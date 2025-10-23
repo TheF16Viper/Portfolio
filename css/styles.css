@@ -1,0 +1,25 @@
+/* File: multi/css/styles.css */
+/* Place this file at multi/css/styles.css */
+:root{--teal:#008f87;--muted:#6b6b6b;--bg:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;color:#222;background:var(--bg); background-color: #eef7f6;}
+.header{display:flex;justify-content:space-between;align-items:center;padding:18px 28px;border-bottom:1px solid #008f87}
+.brand{font-weight:800;color:var(--teal);font-size:20px}
+.nav a{margin-left:16px;color:var(--muted);text-decoration:none;font-weight:600}
+main{margin: 10% 10% 10% 10%;}
+.nav a:hover{text-transform: uppercase;color: #008f87;}
+.wrapper{max-width:1000px;margin:36px auto;padding:5% 5% 5% 5%;}
+.hero{background:white;display:flex;gap:28px;align-items:center; padding:5% 5% 5% 5%; border-radius: 2%;}
+.hero .title{font-size:28px; color: #008f87;}
+.card{background:#fbfdfd;padding:18px;border-radius:10px;box-shadow:0 6px 20px rgba(0,0,0,0.04);margin-top:18px}
+.card h3{text-transform: uppercase; text-align: center;  color: #008f87; text-decoration: underline;}
+.skills{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}
+.skills li{background:#f2fffd;padding:8px 10px;border-radius:8px;color:var(--teal);font-weight:700}
+.skills li:hover {
+  background: #008f87;
+  color: #fff;
+  transform: scale(1.05);
+  transition: all 0.2s ease;
+}
+.footer{padding:18px;text-align:center;color:var(--muted);margin-top:28px}
+@media(max-width:880px){.hero{flex-direction:column}}
